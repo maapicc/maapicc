@@ -29,7 +29,7 @@
 <p align="center">
 <br>^w^<br>
 
-*[@Foliose](https://github.com/Raivings)[@Mike](https://github.com/ch3shyre) 
+*[@Foliose](https://github.com/Raivings) hey hello [@Mike](https://github.com/ch3shyre) 
     [@Fies](https://github.com/wifiesh)
 [@Lexis](https://github.com/puplexis)
 [@Ryo](https://github.com/itsjustryo)
