@@ -29,9 +29,8 @@
 <p align="center">
 <br>^w^<br>
 
-*[@Mike](https://github.com/ch3shyre) 
+*[@Foliose](https://github.com/Raivings)[@Mike](https://github.com/ch3shyre) 
     [@Fies](https://github.com/wifiesh)
-  [@Foliose](https://github.com/Raivings)
 [@Lexis](https://github.com/puplexis)
 [@Ryo](https://github.com/itsjustryo)
 [@Aven](https://github.com/avenueq)
